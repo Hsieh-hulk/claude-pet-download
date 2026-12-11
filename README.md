@@ -12,12 +12,32 @@ Windows 桌面寵物：Clawd 站在工作列上緣走來走去，並跟著 Claud
 
 | Claude Code 的狀態 | Clawd |
 |---|---|
-| 工作中 | 站上筆電、拿起小棒子敲個不停 |
+| 思考中 | 手托下巴，頭上冒出思考泡泡 |
+| 找檔案（Read、Grep、Glob） | 拿放大鏡左右看 |
+| 查網路（WebSearch、WebFetch） | 捧著轉動的地球儀 |
+| 跑指令（Bash、PowerShell） | 捧著小終端機打字 |
+| 工作中（其他工具） | 站上筆電、拿起小棒子敲個不停 |
+| 子代理（subagent）執行中 | 拋接三顆球指揮 |
+| 壓縮對話 | 拿掃把掃地 |
 | 等你核准（權限、提問） | 揮手、驚嘆號、氣泡「等你核准」、提示音 |
 | 完成 | 跳一下、閃光、氣泡「完成了」、提示音 |
 | 出錯 | X 眼、冒汗、氣泡「出錯了」、提示音 |
 
+兩個以上 session 同時工作時，右上角會顯示數量。「完成」會等所有子代理和其他 session 都結束後才出現。
+
 另外，游標停在 Claude 桌面版的輸入框時，頭上會出現三個點輪流跳動的氣泡。
+
+### 互動與日常
+
+- **摸頭**：游標停在牠身上約 1 秒，會瞇眼、冒愛心。
+- **嚇一跳**：游標快速掃過牠旁邊，會跳起來往反方向走開。
+- **生氣**：連點 4 下會跺腳冒煙。
+- **頭暈**：從很高的地方摔下，或拖著猛甩，落地後會眼冒金星。
+- **站在視窗上**：拖到視窗上方放手，可以站在視窗上緣走動；走到邊緣或視窗移走就掉下去。
+- **閒著時**：看書、拋接球、掃地、躲貓貓，偶爾頂著紙箱走路。
+- **作息**：啟動時打招呼；深夜比較早睡著。
+- **電腦狀態**：播放音樂或影片時戴耳機跳舞；筆電電量低於 15% 時舉空電池提醒；你離開 10 分鐘以上回來時向你揮手。
+- **帽子**：依節日自動戴聖誕帽、派對帽、紅色毛帽，也可以固定選一頂或不戴。
 
 ### 需要什麼
 
@@ -39,7 +59,7 @@ Windows 桌面寵物：Clawd 站在工作列上緣走來走去，並跟著 Claud
 
 - **左鍵點一下**：跳一下（頭上有「完成了／出錯了」氣泡時一併收掉）。
 - **左鍵拖曳**：搬到別處，放手後掉回地面。
-- **右鍵**：暫停／繼續走動、大小、提示音、打字提示、開機自動啟動、結束。
+- **右鍵**：暫停／繼續走動、大小、帽子、提示音、打字提示、開機自動啟動、結束。
 - 找不到寵物時再執行一次 Claude Pet：不會多開，會把原本那隻叫到滑鼠所在的螢幕。
 - 寵物所在的螢幕被全螢幕程式（遊戲、影片）佔滿時會自動隱藏。
 
@@ -50,7 +70,8 @@ Windows「設定 → 應用程式 → 已安裝的應用程式」找到 **Claude
 ### 安全與隱私
 
 - 連動 Claude Code 時，安裝程式只會在 `~/.claude/settings.json` 新增指向 `ClaudePet.Hook.exe` 的 hooks，其他設定原封不動，並先備份成 `settings.json.bak-<時間>`。
-- Hook 程式只把事件名稱傳給本機的寵物（本機 named pipe），不會連到任何網路，不輸出內容。
+- Hook 程式只把事件名稱、session ID、工具名稱、通知類型和上層行程編號傳給本機的寵物（本機 named pipe），不傳對話或工具內容，不會連到任何網路，不輸出內容。
+- 跳舞、低電量提醒、歡迎回來只讀取喇叭目前的音量、電池電量、鍵盤滑鼠閒置多久，不錄音，也不記錄按鍵。
 - 打字提示是透過 Windows 無障礙介面（UI Automation）看鍵盤焦點是不是輸入框，不監聽鍵盤，也不讀取你輸入的內容。
 - 設定檔在 `%APPDATA%\ClaudePet`，記錄檔在 `%LOCALAPPDATA%\ClaudePet`。
 - 這是非官方的個人專案，與 Anthropic 無關。
@@ -63,12 +84,32 @@ A Windows desktop pet: Clawd walks along the top of your taskbar and reacts to w
 
 | Claude Code state | Clawd |
 |---|---|
-| Working | Stands on a laptop and taps away with a little stick |
+| Thinking | Rests its chin on its hand under a thought bubble |
+| Searching files (Read, Grep, Glob) | Looks around with a magnifier |
+| Searching the web (WebSearch, WebFetch) | Holds a spinning globe |
+| Running commands (Bash, PowerShell) | Types on a tiny terminal |
+| Working (other tools) | Stands on a laptop and taps away with a little stick |
+| Subagents running | Juggles three balls to direct them |
+| Compacting the conversation | Sweeps with a broom |
 | Waiting for approval (permission, question) | Waves, shows a "!" and a bubble, plays a sound |
 | Done | Jumps, sparkles, shows a bubble, plays a sound |
 | Error | X eyes, sweat drop, shows a bubble, plays a sound |
 
+When two or more sessions are working, a count appears at the top right. "Done" waits until all subagents and other sessions have finished.
+
 While the cursor is in the Claude desktop app's input box, three bouncing dots appear above the pet.
+
+### Play and daily life
+
+- **Petting**: rest the cursor on it for about a second and it closes its eyes, with hearts.
+- **Startle**: sweep the cursor quickly past it and it jumps and walks the other way.
+- **Anger**: click four times in a row and it stomps and fumes.
+- **Dizzy**: after a long fall or a hard shake it sees stars.
+- **Standing on windows**: drop it on a window and it walks along the top edge; it falls off at the end or when the window moves away.
+- **Idle**: reads, juggles, sweeps, plays peekaboo, and sometimes carries a box while walking.
+- **Routine**: says hello at startup and dozes off sooner late at night.
+- **Your computer**: dances with headphones while music or video plays, holds up an empty battery below 15%, and waves when you come back after 10 minutes or more away.
+- **Hats**: seasonal Santa hat, party hat or red cap, or pick one yourself, or none.
 
 ### Requirements
 
@@ -90,7 +131,7 @@ The pet appears right away and starts with Windows from then on. **Restart any C
 
 - **Left click**: jump (also dismisses a "done / error" bubble).
 - **Left drag**: move it; it drops back to the ground when released.
-- **Right click**: pause / resume walking, size, sounds, typing indicator, start with Windows, quit.
+- **Right click**: pause / resume walking, size, hats, sounds, typing indicator, start with Windows, quit.
 - Can't find it? Run Claude Pet again: no second pet is started, the existing one is called to the screen under your cursor.
 - It hides itself while a full-screen program (game, video) covers its screen.
 
@@ -101,7 +142,8 @@ Windows "Settings → Apps → Installed apps", find **Claude Pet** and uninstal
 ### Security and privacy
 
 - When connecting to Claude Code, the installer only adds hooks that run `ClaudePet.Hook.exe` to `~/.claude/settings.json`, leaves everything else as is, and backs the file up first as `settings.json.bak-<timestamp>`.
-- The hook only passes the event name to the pet on your own computer (a local named pipe). It makes no network connections and prints nothing.
+- The hook only passes the event name, session ID, tool name, notification type and parent process IDs to the pet on your own computer (a local named pipe). It sends no conversation or tool content, makes no network connections and prints nothing.
+- For dancing, the battery warning and welcoming you back, the pet reads only the current speaker volume level, the battery level and how long the keyboard and mouse have been idle. It records no audio and no keystrokes.
 - The typing indicator asks Windows accessibility (UI Automation) whether keyboard focus is in an input box. It does not listen to the keyboard or read what you type.
 - Settings live in `%APPDATA%\ClaudePet`, the log in `%LOCALAPPDATA%\ClaudePet`.
 - This is an unofficial personal project, not affiliated with Anthropic.
