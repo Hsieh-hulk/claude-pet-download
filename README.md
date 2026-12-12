@@ -33,7 +33,7 @@ Windows 桌面寵物：Clawd 站在工作列上緣走來走去，並跟著 Claud
 - **嚇一跳**：游標快速掃過牠旁邊，會跳起來往反方向走開。
 - **生氣**：連點 4 下會跺腳冒煙。
 - **頭暈**：從很高的地方摔下，或拖著猛甩，落地後會眼冒金星。
-- **飛回原處**：拖走再放手，牠會自己飛回原本的位置：在上方就開降落傘，在旁邊就張開翅膀滑翔，在下方或很遠就用噴射背包。右鍵可以關掉。
+- **飛回原處**：用左鍵拖走再放手，牠會自己飛回原本的位置：在上方就開降落傘，在旁邊就張開翅膀滑翔，在下方或很遠就用噴射背包。右鍵可以關掉。
 - **站在視窗上**：可以站在視窗上緣走動，視窗移走就掉下去。
 - **活動範圍**：右鍵選「整個螢幕」，牠會自己在工作列和各個視窗上緣之間跳躍、飛行。
 - **閒著時**：看書、拋接球、掃地、躲貓貓，偶爾頂著紙箱走路。
@@ -61,7 +61,8 @@ Windows 桌面寵物：Clawd 站在工作列上緣走來走去，並跟著 Claud
 
 - **左鍵點一下**：跳一下（頭上有「完成了／出錯了」氣泡時一併收掉）。
 - **左鍵拖曳**：搬到別處，放手後飛回原處（關掉「放手後飛回原處」則掉回地面）。
-- **右鍵**：暫停／繼續走動、大小、帽子、活動範圍、放手後飛回原處、提示音、打字提示、開機自動啟動、意見回饋、結束。
+- **右鍵拖曳**：搬到新位置，放手後就留在那裡（一樣有重力，半空中放手會掉到下面的工作列或視窗上緣）。只想挪一點點：按住右鍵約 0.35 秒，等牠被拎起來再移動。
+- **右鍵點一下**：暫停／繼續走動、大小、帽子、活動範圍、放手後飛回原處、提示音、打字提示、開機自動啟動、意見回饋、結束。
 - 找不到寵物時再執行一次 Claude Pet：不會多開，會把原本那隻叫到滑鼠所在的螢幕。
 - 寵物所在的螢幕被全螢幕程式（遊戲、影片）佔滿時會自動隱藏。
 
@@ -108,7 +109,7 @@ While the cursor is in the Claude desktop app's input box, three bouncing dots a
 - **Startle**: sweep the cursor quickly past it and it jumps and walks the other way.
 - **Anger**: click four times in a row and it stomps and fumes.
 - **Dizzy**: after a long fall or a hard shake it sees stars.
-- **Flying home**: drag it away and let go, and it flies back: by parachute from above, on wings from the side, by jetpack from below or far away. You can turn this off in the right-click menu.
+- **Flying home**: drag it away with the left button and let go, and it flies back: by parachute from above, on wings from the side, by jetpack from below or far away. You can turn this off in the right-click menu.
 - **Standing on windows**: it walks along the top edge of a window and falls when the window moves away.
 - **Roaming**: choose the whole screen in the right-click menu and it hops and flies between the taskbar and the tops of your windows.
 - **Idle**: reads, juggles, sweeps, plays peekaboo, and sometimes carries a box while walking.
@@ -136,6 +137,7 @@ The pet appears right away and starts with Windows from then on. **Restart any C
 
 - **Left click**: jump (also dismisses a "done / error" bubble).
 - **Left drag**: move it; on release it flies back (with flying home off, it drops to the ground).
+- **Right drag**: move it to a new spot, where it stays (gravity still applies: let go in mid-air and it drops to the taskbar or window top below). For a tiny adjustment, hold the right button for about 0.35 s until it is picked up, then move.
 - **Right click**: pause / resume walking, size, hats, roaming area, flying home, sounds, typing indicator, start with Windows, feedback, quit.
 - Can't find it? Run Claude Pet again: no second pet is started, the existing one is called to the screen under your cursor.
 - It hides itself while a full-screen program (game, video) covers its screen.
