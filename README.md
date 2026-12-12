@@ -15,7 +15,7 @@ Windows 桌面寵物：Clawd 站在工作列上緣走來走去，並跟著 Claud
 | 思考中 | 手托下巴，頭上冒出思考泡泡 |
 | 找檔案（Read、Grep、Glob） | 拿放大鏡左右看 |
 | 查網路（WebSearch、WebFetch） | 捧著轉動的地球儀 |
-| 跑指令（Bash、PowerShell） | 捧著小終端機打字 |
+| 跑指令（Bash、PowerShell） | 臉變成 `>_` 提示字元，旁邊飄出一行行輸出 |
 | 工作中（其他工具） | 站上筆電、拿起小棒子敲個不停 |
 | 子代理（subagent）執行中 | 拋接三顆球指揮 |
 | 壓縮對話 | 拿掃把掃地 |
@@ -33,11 +33,13 @@ Windows 桌面寵物：Clawd 站在工作列上緣走來走去，並跟著 Claud
 - **嚇一跳**：游標快速掃過牠旁邊，會跳起來往反方向走開。
 - **生氣**：連點 4 下會跺腳冒煙。
 - **頭暈**：從很高的地方摔下，或拖著猛甩，落地後會眼冒金星。
-- **站在視窗上**：拖到視窗上方放手，可以站在視窗上緣走動；走到邊緣或視窗移走就掉下去。
+- **飛回原處**：拖走再放手，牠會自己飛回原本的位置：在上方就開降落傘，在旁邊就張開翅膀滑翔，在下方或很遠就用噴射背包。右鍵可以關掉。
+- **站在視窗上**：可以站在視窗上緣走動，視窗移走就掉下去。
+- **活動範圍**：右鍵選「整個螢幕」，牠會自己在工作列和各個視窗上緣之間跳躍、飛行。
 - **閒著時**：看書、拋接球、掃地、躲貓貓，偶爾頂著紙箱走路。
 - **作息**：啟動時打招呼；深夜比較早睡著。
 - **電腦狀態**：播放音樂或影片時戴耳機跳舞；筆電電量低於 15% 時舉空電池提醒；你離開 10 分鐘以上回來時向你揮手。
-- **帽子**：依節日自動戴聖誕帽、派對帽、紅色毛帽，也可以固定選一頂或不戴。
+- **帽子**：節日限定帽子到期間自動戴上（元旦、春節、元宵、情人節、兒童節、端午、中秋、萬聖節、聖誕）；常駐帽子有皇冠、畢業帽、鴨舌帽、紳士帽、蝴蝶結，隨時可換，也可以不戴。
 
 ### 需要什麼
 
@@ -58,8 +60,8 @@ Windows 桌面寵物：Clawd 站在工作列上緣走來走去，並跟著 Claud
 ### 操作
 
 - **左鍵點一下**：跳一下（頭上有「完成了／出錯了」氣泡時一併收掉）。
-- **左鍵拖曳**：搬到別處，放手後掉回地面。
-- **右鍵**：暫停／繼續走動、大小、帽子、提示音、打字提示、開機自動啟動、結束。
+- **左鍵拖曳**：搬到別處，放手後飛回原處（關掉「放手後飛回原處」則掉回地面）。
+- **右鍵**：暫停／繼續走動、大小、帽子、活動範圍、放手後飛回原處、提示音、打字提示、開機自動啟動、結束。
 - 找不到寵物時再執行一次 Claude Pet：不會多開，會把原本那隻叫到滑鼠所在的螢幕。
 - 寵物所在的螢幕被全螢幕程式（遊戲、影片）佔滿時會自動隱藏。
 
@@ -87,7 +89,7 @@ A Windows desktop pet: Clawd walks along the top of your taskbar and reacts to w
 | Thinking | Rests its chin on its hand under a thought bubble |
 | Searching files (Read, Grep, Glob) | Looks around with a magnifier |
 | Searching the web (WebSearch, WebFetch) | Holds a spinning globe |
-| Running commands (Bash, PowerShell) | Types on a tiny terminal |
+| Running commands (Bash, PowerShell) | Its face turns into a `>_` prompt and lines of output drift up |
 | Working (other tools) | Stands on a laptop and taps away with a little stick |
 | Subagents running | Juggles three balls to direct them |
 | Compacting the conversation | Sweeps with a broom |
@@ -105,11 +107,13 @@ While the cursor is in the Claude desktop app's input box, three bouncing dots a
 - **Startle**: sweep the cursor quickly past it and it jumps and walks the other way.
 - **Anger**: click four times in a row and it stomps and fumes.
 - **Dizzy**: after a long fall or a hard shake it sees stars.
-- **Standing on windows**: drop it on a window and it walks along the top edge; it falls off at the end or when the window moves away.
+- **Flying home**: drag it away and let go, and it flies back: by parachute from above, on wings from the side, by jetpack from below or far away. You can turn this off in the right-click menu.
+- **Standing on windows**: it walks along the top edge of a window and falls when the window moves away.
+- **Roaming**: choose the whole screen in the right-click menu and it hops and flies between the taskbar and the tops of your windows.
 - **Idle**: reads, juggles, sweeps, plays peekaboo, and sometimes carries a box while walking.
 - **Routine**: says hello at startup and dozes off sooner late at night.
 - **Your computer**: dances with headphones while music or video plays, holds up an empty battery below 15%, and waves when you come back after 10 minutes or more away.
-- **Hats**: seasonal Santa hat, party hat or red cap, or pick one yourself, or none.
+- **Hats**: limited-time festival hats appear on their own (New Year, Lunar New Year, Lantern Festival, Valentine's Day, Children's Day, Dragon Boat, Mid-Autumn, Halloween, Christmas); a crown, mortarboard, baseball cap, top hat and bow are always available, or wear none.
 
 ### Requirements
 
@@ -130,8 +134,8 @@ The pet appears right away and starts with Windows from then on. **Restart any C
 ### Controls
 
 - **Left click**: jump (also dismisses a "done / error" bubble).
-- **Left drag**: move it; it drops back to the ground when released.
-- **Right click**: pause / resume walking, size, hats, sounds, typing indicator, start with Windows, quit.
+- **Left drag**: move it; on release it flies back (with flying home off, it drops to the ground).
+- **Right click**: pause / resume walking, size, hats, roaming area, flying home, sounds, typing indicator, start with Windows, quit.
 - Can't find it? Run Claude Pet again: no second pet is started, the existing one is called to the screen under your cursor.
 - It hides itself while a full-screen program (game, video) covers its screen.
 
