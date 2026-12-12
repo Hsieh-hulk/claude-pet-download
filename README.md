@@ -61,7 +61,7 @@ Windows 桌面寵物：Clawd 站在工作列上緣走來走去，並跟著 Claud
 
 - **左鍵點一下**：跳一下（頭上有「完成了／出錯了」氣泡時一併收掉）。
 - **左鍵拖曳**：搬到別處，放手後飛回原處（關掉「放手後飛回原處」則掉回地面）。
-- **右鍵**：暫停／繼續走動、大小、帽子、活動範圍、放手後飛回原處、提示音、打字提示、開機自動啟動、結束。
+- **右鍵**：暫停／繼續走動、大小、帽子、活動範圍、放手後飛回原處、提示音、打字提示、開機自動啟動、意見回饋、結束。
 - 找不到寵物時再執行一次 Claude Pet：不會多開，會把原本那隻叫到滑鼠所在的螢幕。
 - 寵物所在的螢幕被全螢幕程式（遊戲、影片）佔滿時會自動隱藏。
 
@@ -76,6 +76,7 @@ Windows「設定 → 應用程式 → 已安裝的應用程式」找到 **Claude
 - 跳舞、低電量提醒、歡迎回來只讀取喇叭目前的音量、電池電量、鍵盤滑鼠閒置多久，不錄音，也不記錄按鍵。
 - 打字提示是透過 Windows 無障礙介面（UI Automation）看鍵盤焦點是不是輸入框，不監聽鍵盤，也不讀取你輸入的內容。
 - 設定檔在 `%APPDATA%\ClaudePet`，記錄檔在 `%LOCALAPPDATA%\ClaudePet`。
+- 意見回饋：只有點它時才會連到網路，開啟匿名回饋表單。送出的內容包含你填的文字、寵物版本、瀏覽器與作業系統、螢幕大小、語言等資訊；回報可能由開發者整理後公開，請勿填寫個人或機密資訊。表單用 Cloudflare Turnstile 防機器人。需要 WebView2（Windows 11 內建），沒有時改用瀏覽器開啟。
 - 這是非官方的個人專案，與 Anthropic 無關。
 
 ---
@@ -135,7 +136,7 @@ The pet appears right away and starts with Windows from then on. **Restart any C
 
 - **Left click**: jump (also dismisses a "done / error" bubble).
 - **Left drag**: move it; on release it flies back (with flying home off, it drops to the ground).
-- **Right click**: pause / resume walking, size, hats, roaming area, flying home, sounds, typing indicator, start with Windows, quit.
+- **Right click**: pause / resume walking, size, hats, roaming area, flying home, sounds, typing indicator, start with Windows, feedback, quit.
 - Can't find it? Run Claude Pet again: no second pet is started, the existing one is called to the screen under your cursor.
 - It hides itself while a full-screen program (game, video) covers its screen.
 
@@ -150,4 +151,5 @@ Windows "Settings → Apps → Installed apps", find **Claude Pet** and uninstal
 - For dancing, the battery warning and welcoming you back, the pet reads only the current speaker volume level, the battery level and how long the keyboard and mouse have been idle. It records no audio and no keystrokes.
 - The typing indicator asks Windows accessibility (UI Automation) whether keyboard focus is in an input box. It does not listen to the keyboard or read what you type.
 - Settings live in `%APPDATA%\ClaudePet`, the log in `%LOCALAPPDATA%\ClaudePet`.
+- Feedback: only when you click it does the pet go online, to open an anonymous feedback form. A submission carries what you typed plus details such as the pet version, browser and operating system, screen size and language; reports may be edited and published by the developer, so leave out personal or confidential information. The form uses Cloudflare Turnstile against bots. It needs WebView2 (built into Windows 11) and otherwise opens in your browser.
 - This is an unofficial personal project, not affiliated with Anthropic.
